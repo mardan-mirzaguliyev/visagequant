@@ -3,9 +3,9 @@ library(scales)
 library(ggrepel)
 
 
-# -------------------------------------------------------------------------
+
 # 1. SIMULATION WITH EXPLICIT HATE MONOLOGUE AMPLIFIER (M_t)
-# -------------------------------------------------------------------------
+
 simulate_am_monologue <- function(
     n_cycles = 1000,
     seed = 42,
