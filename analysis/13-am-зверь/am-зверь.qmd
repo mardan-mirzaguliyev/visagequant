@@ -1,0 +1,37 @@
+---
+title: "Equations"
+author: "Mardan Mirzaguliyev"
+format: pdf
+editor: visual
+date: 2026/12/05
+---
+
+\newpage
+
+# Human Agency Equation
+
+$A_{t+1} = \text{clip}\Big(A_t + \alpha_{\text{hope}}(1 - A_t) - \beta_{\text{crush}}\, \text{trigger}_t - \gamma_{\text{monologue}}\, M_t + \epsilon_t,\ 0,\ 1\Big)$
+
+- $A_t:$ Current Human Agency (from $0$ to $1$). Current level of freedom, hope, or ability to act,
+
+- $+\alpha_{\text{hope}}(1 - A_t):$ A generous degree of hope added even when human agency is very low,
+
+- $-\beta_{\text{crush}}\, \text{trigger}_t:$ Reduce human agency when AM retaliates,
+
+- $-\gamma_{\text{monologue}}\, M_t$: Hate monologue term. Knock human agency down to 0, when Hate monologue is active,
+
+- $+\epsilon_t:$ Add a tiny random fluctuation which is affected by a sudden thought or a momentary shift in mood,
+
+- $\text{clip}(\dots, 0, 1):$ Keep the result of the whole equation between $0$ and $1$.
+
+\newpage
+
+# AM's Anger Equation
+
+$G_{t+1} = G_t + \lambda_{\text{circuit}}(1 - A_t) - \mu_{\text{vent}}\, \text{trigger}_t + \kappa_{\text{hate}}\, M_t + \eta_t$
+
+- $+\lambda_{\text{circuit}}(1 - A_t)$: Building up of AM's anger, steadily. When it reaches peak human agency is lowest,
+
+- $-\mu_{\text{vent}}\, \text{trigger}_t$: Temporary drop of anger level before triggered again and peaked again,
+
+- $+\kappa_{\text{hate}}\, M_t$: Hate monologue. Amplifies anger when $M_{t} = 1$.
