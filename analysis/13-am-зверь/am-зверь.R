@@ -3,7 +3,6 @@ library(scales)
 library(ggrepel)
 
 
-
 # 1. SIMULATION WITH EXPLICIT HATE MONOLOGUE AMPLIFIER (M_t)
 
 simulate_am_monologue <- function(
@@ -111,9 +110,8 @@ hate_callouts <- hate_df %>%
   )
 
 
-# -------------------------------------------------------------------------
 # 2. SCATTER PLOT EMPHASIZING THE HATE MONOLOGUE
-# -------------------------------------------------------------------------
+
 p_hate_emphasized <- ggplot(sim_monologue_df, aes(x = human_agency, y = am_hatred)) +
   # Shaded vertical zone highlighting the HATE monologue corridor
   annotate(
