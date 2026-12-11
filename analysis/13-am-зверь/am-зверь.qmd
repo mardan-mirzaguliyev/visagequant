@@ -3,7 +3,7 @@ title: "Equations"
 author: "Mardan Mirzaguliyev"
 format: pdf
 editor: visual
-date: 2026/12/05
+date: 2026/12/11
 ---
 
 \newpage
