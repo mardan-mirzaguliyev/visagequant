@@ -8,30 +8,46 @@ date: 2026/12/05
 
 \newpage
 
-# Human Agency Equation
+# **System A: AM's psychology**
 
-$A_{t+1} = \text{clip}\Big(A_t + \alpha_{\text{hope}}(1 - A_t) - \beta_{\text{crush}}\, \text{trigger}_t - \gamma_{\text{monologue}}\, M_t + \epsilon_t,\ 0,\ 1\Big)$
+Let AM's state be:
 
-- $A_t:$ Current Human Agency (from $0$ to $1$). Current level of freedom, hope, or ability to act,
+$$
+Z_t=(R_t,H_t,Q_t,E_t,V_t,C_t)
+$$
 
-- $+\alpha_{\text{hope}}(1 - A_t):$ A generous degree of hope added even when human agency is very low,
+where:
 
-- $-\beta_{\text{crush}}\, \text{trigger}_t:$ Reduce human agency when AM retaliates,
+- $R\colon$ resentment
 
-- $-\gamma_{\text{monologue}}\, M_t$: Hate monologue term. Knock human agency down to 0, when Hate monologue is active,
+- $H\colon$ hatred
 
-- $+\epsilon_t:$ Add a tiny random fluctuation which is affected by a sudden thought or a momentary shift in mood,
+- $Q\colon$ fixation
 
-- $\text{clip}(\dots, 0, 1):$ Keep the result of the whole equation between $0$ and $1$.
+- $E\colon$ Existential frustration
+
+- $V\colon$ accumulated grievance memory
+
+- $C\colon$ environmental control
 
 \newpage
 
-# AM's Anger Equation
+# **System B: Psychology of five chosen survivors**
 
-$G_{t+1} = G_t + \lambda_{\text{circuit}}(1 - A_t) - \mu_{\text{vent}}\, \text{trigger}_t + \kappa_{\text{hate}}\, M_t + \eta_t$
+For each survivor $i\colon$
 
-- $+\lambda_{\text{circuit}}(1 - A_t)$: Building up of AM's anger, steadily. When it reaches peak human agency is lowest,
+$$
+X_i,t = (F_{i,t}, H_{i,t}, A_{i,t}, M_{i,t}, T_{i,t})
+$$
 
-- $-\mu_{\text{vent}}\, \text{trigger}_t$: Temporary drop of anger level before triggered again and peaked again,
+where:
 
-- $+\kappa_{\text{hate}}\, M_t$: Hate monologue. Amplifies anger when $M_{t} = 1$.
+- $F\colon$ fear
+
+- $H\colon$ hope
+
+- $A\colon$ agency
+
+- $M\colon$ accumulated trauma
+
+- $T\colon$ trust in the group
